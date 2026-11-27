@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-ssr
+*.log
+*.local
+.vscode
+.idea
+.DS_Store
+Dockerfile
+.dockerignore
+README.md
